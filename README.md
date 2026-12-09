@@ -6,8 +6,6 @@ A command-line interface for searching and retrieving mountain peak data from [P
 
 > **Other projects you might like:** [PNW Climb Planner](https://dreamiurg.net/pnw-climb-planner.html) · [mountaineers-mcp](https://github.com/dreamiurg/mountaineers-mcp) · [mountaineers-assistant](https://github.com/dreamiurg/mountaineers-assistant) · [claude-mountaineering-skills](https://github.com/dreamiurg/claude-mountaineering-skills)
 
-<a href='https://ko-fi.com/Q3N622FHZM' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi5.png?v=6' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
-
 ## Features
 
 - 🔍 **Search peaks** by name with instant results
@@ -216,4 +214,4 @@ MIT License - see [LICENSE](LICENSE) file for details.
 - **[claude-mountaineering-skills](https://github.com/dreamiurg/claude-mountaineering-skills)** — automated route research: weather, hazards, and trip reports in one report
 - more at [dreamiurg.net/projects](https://dreamiurg.net/projects/)
 
-Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this project saved you time, you can [buy me a coffee](https://ko-fi.com/Q3N622FHZM) — appreciated, never expected.
+Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this project saved you time, you can [buy me a coffee](https://ko-fi.com/dreamiurg) — appreciated, never expected.

@@ -51,6 +51,7 @@ peakbagger = "peakbagger.cli:main"
 Homepage = "https://github.com/dreamiurg/peakbagger-cli"
 Repository = "https://github.com/dreamiurg/peakbagger-cli"
 Issues = "https://github.com/dreamiurg/peakbagger-cli/issues"
+Funding = "https://ko-fi.com/dreamiurg"
 
 [tool.setuptools.packages.find]
 where = ["."]
