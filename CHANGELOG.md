@@ -5,6 +5,13 @@
 
 * add field parity and URLs to ascent show text output ([#18](https://github.com/dreamiurg/peakbagger-cli/issues/18)) ([5718c82](https://github.com/dreamiurg/peakbagger-cli/commit/5718c82eaeae17e83599cae22c29335f4daf8df2))
 
+## [1.11.2](https://github.com/dreamiurg/peakbagger-cli/compare/v1.11.1...v1.11.2) (2026-12-09)
+
+
+### Documentation
+
+* add Ko-fi tip link ([#102](https://github.com/dreamiurg/peakbagger-cli/issues/102)) ([db220d8](https://github.com/dreamiurg/peakbagger-cli/commit/db220d86dd332630de414e0e9a547194238776e9))
+
 ## [1.11.1](https://github.com/dreamiurg/peakbagger-cli/compare/v1.11.0...v1.11.1) (2026-06-30)
 
 
