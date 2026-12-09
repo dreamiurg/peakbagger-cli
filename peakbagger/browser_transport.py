@@ -147,7 +147,7 @@ def solve_challenge(
         ChallengeNotSolvedError: the challenge did not clear in time.
     """
     try:
-        from patchright.sync_api import sync_playwright  # ty: ignore[unresolved-import]
+        from patchright.sync_api import sync_playwright  # ty: ignore[import-not-found]
     except ImportError as e:
         raise BrowserTransportUnavailableError(
             "patchright is required to bypass Cloudflare. Install it with: "
