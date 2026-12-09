@@ -128,10 +128,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0  # v5
-      - name: Install Semgrep
-        run: pip install semgrep==1.139.0
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
       - name: Run Semgrep
-        run: semgrep scan --config auto --error .
+        run: uvx semgrep==1.186.0 scan --config auto --error .
 
   complexity:
     name: Complexity
